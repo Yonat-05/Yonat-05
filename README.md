@@ -19,7 +19,6 @@
 
 ### Game Dev
 When I'm not wrestling with microcontrollers and motor drivers, I like to do game design:
-* Check out my game [Power Supply](https://additionalram.itch.io/power-supply)
-* Browse my [Itch.io Page](https://yonat-05.itch.io/)
+* Check out [Power Supply](https://additionalram.itch.io/power-supply) (made for a gamejam)
 
 ---
