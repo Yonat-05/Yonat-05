@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hello there 👋 I'm Yonat
-
 ### 💻 Computer Engineering Student | Robotics & Embedded Systems Enthusiast
 
 [![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)](https://github.com/Yonat-05)
@@ -14,12 +12,12 @@
 
 ---
 
-### 🚀 What I'm Focused On
+### What I'm Focused On
 * **Embedded Systems & Robotics:** Writing bare-metal code, handling sensor fusion, and fighting physical hardware limitations (like building [RaPID-v1](https://github.com/Yonat-05/RaPID-v1)).
 * **UAV Development:** Working with **ROS2** and **PX4** to write real-time detection and mission nodes as a software developer for the **Pars UAV** university competition team.
 * **Academic Path:** Studying Computer Engineering at Ondokuz Mayıs University (OMU).
 
-### 🎮 Side Quests (Game Dev)
+### Game Dev
 When I'm not wrestling with microcontrollers and motor drivers, I like to do game design:
 * Check out my game [Power Supply](https://additionalram.itch.io/power-supply)
 * Browse my [Itch.io Page](https://yonat-05.itch.io/)
